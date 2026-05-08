@@ -20,6 +20,8 @@ A C# WPF + SQLite money transfer platform built for UK and international transfe
 - Password: `admin123`
 
 ## Entity Relationship Diagram (ERD)
+`AML` in the diagram stands for **Anti-Money Laundering**.
+
 ```mermaid
 erDiagram
     Users {
